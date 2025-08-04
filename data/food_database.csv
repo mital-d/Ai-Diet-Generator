@@ -1,0 +1,18 @@
+food_name,category,serving_size_g,calories,protein,carbs,fat,dietary_tags,allergens
+Chicken Breast,protein,100,165,31,0,3.6,meat,none
+Brown Rice,grain,100,123,2.7,25.6,0.9,none,none
+Broccoli,vegetable,100,55,3.7,11.2,0.6,none,none
+Olive Oil,fat,10,88,0,0,10,none,none
+Egg,protein,50,78,6,0.6,5.3,animal_product,egg
+Almond,nut,10,57,2.1,2.2,5,none,nuts
+Milk,dairy,100,42,3.4,5,1,animal_product,dairy
+Apple,fruit,100,52,0.3,13.8,0.2,none,none
+Lentils,legume,100,116,9,20,0.4,vegetarian,none
+Tofu,protein,100,76,8,2,4.8,vegan,soy
+Spinach,vegetable,100,23,2.9,3.6,0.4,none,none
+Whole Wheat Bread,grain,50,130,5,25,1.5,none,gluten
+Salmon,protein,100,208,20,0,13,meat,fish
+Sweet Potato,vegetable,100,86,1.6,20.1,0.1,none,none
+Greek Yogurt,dairy,100,59,10,3.6,0.4,animal_product,dairy
+Oats,grain,100,389,16.9,66.3,6.9,none,gluten
+Avocado,fruit,100,160,2,9,15,none,none

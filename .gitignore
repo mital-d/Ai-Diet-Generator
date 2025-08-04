@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+venv/
+
+# Byte-code files
+*.pyc
+__pycache__/
+
+# OS generated files
+.DS_Store
+Thumbs.db
